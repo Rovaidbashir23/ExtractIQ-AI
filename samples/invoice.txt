@@ -1,0 +1,8 @@
+INVOICE
+Vendor: Acme Technologies
+Invoice ID: INV-0042
+Date: 2026-12-04
+Currency: USD
+Subtotal: 1500.00
+Tax: 150.00
+Total: 1650.00
